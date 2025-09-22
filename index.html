@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dev Board</title>
+    <!-- tailwind and css -->
+     <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+<script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+</head>
+<body class="bg-cyan-50 p-[1px] py-4">
+<header>
+<nav class="flex justify-between px-5 w-9/12 mx-auto bg-white rounded-lg mt-4">
+    <div class="flex justify-center items-center gap-2">
+       <img src="./assets/logo.png" alt="" class="w-5"> 
+       <h1 class="text-lg">Dev<span class="text-black font-bold">Board</span></h1>
+    </div>
+    <div class="flex items-center justify-center gap-3">
+        <input type="checkbox" name="" id="" checked >
+        <span class="text-lg font-bold" id="nav-num">23</span>
+        <img src="./assets/theme-btn.png" class="w-5" id="theme-logo" alt="">
+    </div>
+</nav>
+</header>
+<main class="w-3/4 mx-auto flex">
+    <!-- left- -->
+    <div class="w-3/4">
+<!-- head section -->
+ <section class=" bg-white mt-3  grid grid-cols-4 gap-3 p-3">
+   <div class="flex items-center gap-2 bg-cyan-50 p-2 rounded-xl justify-center ">
+        
+            <input type="checkbox" name="" id="" checked>
+            <div>
+            <p class="text-xs">Task assigned</p>
+            <span class="font-bold " id="task-num">06</span></div></div>
+        <div class="flex bg-gradient-to-r from-[#4962FC] to-[#9BA8F8] col-span-2 items-center gap-2 rounded-md p-3" id="discover">
+            <img src="./assets/board.png" alt="" class="w-10 h-10">
+            <div class="text-white">
+                <p>Discobver Something</p>
+                <p>New Today!</p>
+            </div>
+          
+         </div>
+        <div class="flex bg-cyan-50 justify-center items-center gap-3 rounded-md p-3">
+            <img src="./assets/calender.png" alt="" class="w-4 h-5">
+            <div>
+                <span id="day">Wed</span>
+                <p id="dateId"></p>
+            </div>
+        </div>
+        
+ </section>
+ <!-- card section -->
+ <section class=" card grid grid-cols-3 gap-3 px-3 bg-white pb-2">
+    <!-- card-1 -->
+  <div class="bg-cyan-50 py-4 rounded-xl">
+    <small class="bg-white m-2 p-2">shopEase</small>
+    <h2 class="font-semibold m-2 p-2">Fix Mobile Button Issue</h2>
+    <p class="overflow-hidden overflow-ellipsis line-clamp-3  text-gray-400 text-[12px] bg-white m-2 px-2 pt-1 h-15">Debug using Chrome DevTools, check for overlapping elements, and ensure onClick works properly
+and ensure onClick works properly</p>
+<div class="flex justify-between items-center">
+    <div class="m-1 p-1 ">
+       <small class="text-gray bg-white w-3/5 text-center block text-[12px]">Deadline</small>
+       <span class="font-semibold text-[12px] date" ></span> 
+    </div>
+    <button class="bg-blue-500 h-8 rounded-lg text-[13px] px-1 text-white complete-js">Completed</button>
+</div>
+  </div>
+  <!-- card-2 -->
+  <div class="bg-cyan-50 py-4 rounded-xl">
+    <small class="bg-white m-2 p-2">CloudSync</small>
+    <h2 class="font-semibold m-2 p-2">Add Dark Mode</h2>
+    <p class="overflow-hidden overflow-ellipsis line-clamp-3  text-gray-400 text-[12px] bg-white m-2 px-2 pt-1 h-15">Store the user's preference in localStorage, update CSS variables dynamically, and apply a smooth transition effect.</p>
+<div class="flex justify-between items-center">
+    <div class="m-1 p-1 ">
+       <small class="text-gray bg-white w-3/5 text-center block text-[12px]">Deadline</small>
+       <span class="font-semibold text-[12px] date" ></span> 
+    </div>
+    <button class="bg-blue-500 h-8 rounded-lg text-[13px] px-1 text-white complete-js">Completed</button>
+</div>
+  </div>
+  <!-- card-3 -->
+  <div class="bg-cyan-50 py-4 rounded-xl">
+    <small class="bg-white m-2 p-2">SwiftPay</small>
+    <h2 class="font-semibold m-2 p-2">Optimize  Home page</h2>
+    <p class="overflow-hidden overflow-ellipsis line-clamp-3  text-gray-400 text-[12px] bg-white m-2 px-2 pt-1 h-15">Debug using Chrome DevTools, check for overlapping elements, and ensure onClick works properly
+and ensure onClick works properly</p>
+<div class="flex justify-between items-center">
+    <div class="m-1 p-1 ">
+       <small class="text-gray bg-white w-3/5 text-center block text-[12px]">Deadline</small>
+       <span class="font-semibold text-[12px] date" ></span> 
+    </div>
+    <button class="bg-blue-500 h-8 rounded-lg text-[13px] px-1 text-white complete-js">Completed</button>
+</div>
+  </div>
+  <!-- card-4 -->
+  <div class="bg-cyan-50 py-4 rounded-xl">
+    <small class="bg-white m-2 p-2">Meta</small>
+    <h2 class="font-semibold m-2 p-2">Add new emoji 🤲</h2>
+    <p class="overflow-hidden overflow-ellipsis line-clamp-3  text-gray-400 text-[12px] bg-white m-2 px-2 pt-1 h-15">Debug using Chrome DevTools, check for overlapping elements, and ensure onClick works properly
+and ensure onClick works properly</p>
+<div class="flex justify-between items-center">
+    <div class="m-1 p-1 ">
+       <small class="text-gray bg-white w-3/5 text-center block text-[12px]">Deadline</small>
+       <span class="font-semibold text-[12px] date" ></span> 
+    </div>
+    <button class="bg-blue-500 h-8 rounded-lg text-[13px] px-1 text-white complete-js">Completed</button>
+</div>
+  </div>
+  <!-- card-5 -->
+  <div class="bg-cyan-50 py-4 rounded-xl">
+    <small class="bg-white m-2 p-2">Google LLC</small>
+    <h2 class="font-semibold m-2 p-2">Integrate OpenAI API</h2>
+    <p class="overflow-hidden overflow-ellipsis line-clamp-3  text-gray-400 text-[12px] bg-white m-2 px-2 pt-1 h-15">Debug using Chrome DevTools, check for overlapping elements, and ensure onClick works properly
+and ensure onClick works properly</p>
+<div class="flex justify-between items-center">
+    <div class="m-1 p-1 ">
+       <small class="text-gray bg-white w-3/5 text-center block text-[12px]">Deadline</small>
+       <span class="font-semibold text-[12px] date" ></span> 
+    </div>
+    <button class="bg-blue-500 h-8 rounded-lg text-[13px] px-1b text-white complete-js">Completed</button>
+</div>
+  </div>
+  <!-- card-6 -->
+  <div class="bg-cyan-50 py-4 rounded-xl">
+    <small class="bg-white m-2 p-2">Glassdoar</small>
+    <h2 class="font-semibold m-2 p-2">Improve Job searching </h2>
+    <p class="overflow-hidden overflow-ellipsis line-clamp-3  text-gray-400 text-[12px] bg-white m-2 px-2 pt-1 h-15">Debug using Chrome DevTools, check for overlapping elements, and ensure onClick works properly
+and ensure onClick works properly</p>
+<div class="flex justify-between items-center">
+    <div class="m-1 p-1 ">
+       <small class="text-gray bg-white w-3/5 text-center block text-[12px]">Deadline</small>
+       <span class="font-semibold text-[12px] date" ></span> 
+    </div>
+    <button class="bg-blue-500 h-8 rounded-lg text-[13px] px-1 text-white complete-js" id="complete-button-id">Completed</button>
+</div>
+  </div>
+</section></div>
+
+<!-- aside -->
+ <section class="w-1/4 bg-white mt-3 ml-4 text-center rounded-lg">
+    <aside>
+  <div class="text-center p-3">
+    <div class="flex justify-center  items-center gap-2">
+    <img src="./assets/activity.png" class="w-4 h-4" alt="">
+    <h1 class="text-sm font-semibold py-3">Activity Log</h1></div>
+    <button class="bg-blue-500 h-7 rounded-lg text-[13px] px-2 text-white ml-5" id="clean-history">Clean History</button>
+  </div>  
+  <div id="para">
+
+  </div>
+ </aside>
+ </section>
+
+
+</main>
+ <script src="./scripts/utility.js"></script>
+ <script src="./scripts/index.js"></script> 
+  
+</body>
+</html>
