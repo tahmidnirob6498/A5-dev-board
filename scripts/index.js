@@ -73,8 +73,18 @@ for(let date of dates){
 document.getElementById('day').innerText=getDay()
 
 
-// last completed task info
 
+const explore=document.getElementById("discover")
+explore.addEventListener('mouseover',function(){
+    
+  explore.style.transform='scale(1.1)'
+
+})
+explore.addEventListener('mouseout',function(){
+    
+  explore.style.transform='scale(1)'
+
+})
 
 
 
